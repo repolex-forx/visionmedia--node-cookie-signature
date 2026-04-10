@@ -1,0 +1,28 @@
+{
+  "manifest_version": "1.0",
+  "org": "visionmedia",
+  "repo": "node-cookie-signature",
+  "versions": [
+    {
+      "commit": "0167b2d857780f6b3d8919bb7702ab1a1af05ae7",
+      "parsed_at": "2026-04-10T10:56:53.449434+00:00",
+      "tag": "1.2.1",
+      "filetree": "filetree/0167b2d857780f6b3d8919bb7702ab1a1af05ae7.nq.gz",
+      "blobs": [
+        "blob/869ab3517ac91c341cc86f8fab7866343d574beb.nq.gz",
+        "blob/16d8dcd18f32b54f3f9257446df4802b0e33eb4e.nq.gz",
+        "blob/6a3a79d88adc453a2804b861911b46c52cfa1585.nq.gz",
+        "blob/369af15f8511f0d6037937f1610bbc71b39f4e60.nq.gz",
+        "blob/3fbbddb6c11e38c4faf143ddb2ad4c8db7b869f9.nq.gz",
+        "blob/33e55aebca88beb24927f8404c0ca9c84d4a6e06.nq.gz",
+        "blob/f1250e584c94b80208b61cf7cae29db8e486a5c7.nq.gz",
+        "blob/3c3629e647f5ddf82548912e337bea9826b434af.nq.gz"
+      ]
+    }
+  ],
+  "commit": "commit/commit.nq.gz",
+  "branch": "branch/branch.nq.gz",
+  "tag": "tag/tag.nq.gz",
+  "issue": "issue/issue.nq.gz",
+  "pr": "pr/pr.nq.gz"
+}
