@@ -1,9 +1,9 @@
 {
-  "next_action": "enrich",
-  "phase_completed": "ast_skipped",
+  "next_action": "combine",
+  "phase_completed": "enrich",
   "commit_sha": "0167b2d857780f6b3d8919bb7702ab1a1af05ae7",
-  "ts": "2026-04-10T11:09:57Z",
-  "chunks": 1,
-  "triples": 0,
-  "skip_lsp": false
+  "ts": "2026-04-10T11:14:50Z",
+  "call_sites": 52,
+  "call_targets_resolved": 1,
+  "import_targets_resolved": 0
 }

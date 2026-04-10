@@ -1,0 +1,14 @@
+[2026-04-10T11:14:45Z] === ENRICH ITERATION 1 START | repo=visionmedia/node-cookie-signature sha=0167b2d8 ===
+[2026-04-10T11:14:45Z] [iter=1] PHASE START: enrich repo=visionmedia/node-cookie-signature sha=0167b2d8 runlog=/home/runner/work/forx/forx/storage/aggregate/lsp/logs/0167b2d8-enrich-iter-001.log output=/home/runner/work/forx/forx/storage/aggregate/lsp/0167b2d857780f6b3d8919bb7702ab1a1af05ae7.nq.gz
+[2026-04-10T11:14:46Z] [iter=1] Step 1: Loading AST into disk-backed store mem_mb=77 MB
+[2026-04-10T11:14:46Z] [iter=1] AST store loaded triples=3885 load_secs=0 mem_mb=90 MB
+[2026-04-10T11:14:46Z] [iter=1] Step 2: Finding LSP targets mem_mb=90 MB
+[2026-04-10T11:14:46Z] [iter=1] LSP targets found call_sites=52 imports=0 extends=0 implements=0 secs=0
+[2026-04-10T11:14:46Z] [iter=1] Step 2.7: Building position index (one-shot, shared across resolvers) mem_mb=90 MB
+[2026-04-10T11:14:46Z] [iter=1] Position index built positions=278 nodes_with_types=326 secs=0 mem_mb=90 MB
+[2026-04-10T11:14:46Z] [iter=1] Step 3: Starting LSP resolution mem_mb=90 MB already_completed_types=[] already_completed_files=0
+[2026-04-10T11:14:46Z] [iter=1] Resolving target type target_type=call_site count=52
+[2026-04-10T11:14:48Z] [iter=1] Target type resolved target_type=call_site resolved=1 errors=32 secs=2 mem_mb=91 MB
+[2026-04-10T11:14:50Z] [iter=1] Step 5: Writing final enrichment file triples=320
+[2026-04-10T11:14:50Z] [iter=1] Enrichment file written path=/home/runner/work/forx/forx/storage/aggregate/lsp/0167b2d857780f6b3d8919bb7702ab1a1af05ae7.nq.gz size_kb=3
+[2026-04-10T11:14:50Z] [iter=1] PHASE END: enrich elapsed_s=5 elapsed_min=0.1 total_triples=320
